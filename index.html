@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoRecicla - Reciclagem Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">🌱 EcoRecicla</div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#tipos">Tipos</a></li>
+                <li><a href="#dicas">Dicas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Recicle. Reutilize. Renove.</h1>
+            <p>Pequenas atitudes transformam o mundo. Descubra como a reciclagem pode salvar o planeta.</p>
+            <a href="#sobre" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+        <div class="container">
+            <h2>Sobre a Reciclagem</h2>
+            <p>A reciclagem é o processo de transformar materiais usados em novos produtos, reduzindo o desperdício e preservando os recursos naturais. É uma das formas mais eficazes de cuidar do meio ambiente.</p>
+            <div class="cards">
+                <div class="card">
+                    <h3>♻️ Reduz</h3>
+                    <p>Diminui a quantidade de lixo nos aterros sanitários.</p>
+                </div>
+                <div class="card">
+                    <h3>🌍 Preserva</h3>
+                    <p>Economiza recursos naturais como água e energia.</p>
+                </div>
+                <div class="card">
+                    <h3>💚 Transforma</h3>
+                    <p>Gera renda para milhares de famílias no Brasil.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tipos" class="tipos">
+        <div class="container">
+            <h2>Tipos de Materiais Recicláveis</h2>
+            <div class="grid-tipos">
+                <div class="tipo-item" data-cor="#0066cc">
+                    <div class="icone">📄</div>
+                    <h3>Papel</h3>
+                    <p>Jornais, revistas, caixas e folhas.</p>
+                </div>
+                <div class="tipo-item" data-cor="#cc0000">
+                    <div class="icone">🥤</div>
+                    <h3>Plástico</h3>
+                    <p>Garrafas, sacolas e embalagens.</p>
+                </div>
+                <div class="tipo-item" data-cor="#009933">
+                    <div class="icone">🍾</div>
+                    <h3>Vidro</h3>
+                    <p>Garrafas, potes e frascos.</p>
+                </div>
+                <div class="tipo-item" data-cor="#ffcc00">
+                    <div class="icone">🥫</div>
+                    <h3>Metal</h3>
+                    <p>Latas, tampas e alumínio.</p>
+                </div>
+                <div class="tipo-item" data-cor="#663300">
+                    <div class="icone">🍌</div>
+                    <h3>Orgânico</h3>
+                    <p>Restos de alimentos e folhas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dicas" class="dicas">
+        <div class="container">
+            <h2>Dicas Práticas</h2>
+            <ul class="lista-dicas">
+                <li>✅ Separe o lixo reciclável do orgânico</li>
+                <li>✅ Lave embalagens antes de descartar</li>
+                <li>✅ Reutilize potes e sacolas sempre que possível</li>
+                <li>✅ Leve óleo de cozinha usado em pontos de coleta</li>
+                <li>✅ Prefira produtos com embalagens recicláveis</li>
+                <li>✅ Composte restos de alimentos em casa</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+        <div class="container">
+            <h2>Fale Conosco</h2>
+            <form id="form-contato">
+                <input type="text" placeholder="Seu nome" required>
+                <input type="email" placeholder="Seu e-mail" required>
+                <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+            <p id="msg-sucesso"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 EcoRecicla - Todos os direitos reservados | Feito com 💚 pelo planeta</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
